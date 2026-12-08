@@ -1,0 +1,9 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "components": [
+    {"type": "library", "name": "example-http", "purl": "pkg:pypi/example-http@1.0", "version": "1.0", "licenses": [{"license":{"id":"MIT"}}]},
+    {"type": "library", "name": "example-old", "purl": "pkg:pypi/example-old@1.0", "version": "1.0", "licenses": [{"license":{"id":"Apache-2.0"}}]}
+  ]
+}
