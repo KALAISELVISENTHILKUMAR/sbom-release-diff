@@ -1,5 +1,7 @@
 # SBOM Release Diff
 
+[Open the live browser tool](https://kalaiselvisenthilkumar.github.io/sbom-release-diff/). Compares two CycloneDX inventories and flags newly introduced deny-listed licenses. It operates while open and is not an always-on service.
+
 A dependency change can introduce a disallowed license even when all tests pass. This offline, standard-library Python tool compares baseline and release-candidate SBOMs by package identity and can block the release when a configured license appears on an added or changed package.
 
 ```sh
